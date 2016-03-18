@@ -17,4 +17,4 @@ Feel free to edit the list if you are a member and have access.
 Logo design has also been a topic of debate. Submissions welcome!
 
 A draft proposal by @findkiko: 
-![decent logo](https://github.com/DecentralVan/decentral/blob/master/assets/logos/decent_logo_alpha_no_text.svg)
+![decent logo](https://github.com/DecentralVan/decentral/raw/master/assets/logos/decent_logo_alpha_no_text.svg)
