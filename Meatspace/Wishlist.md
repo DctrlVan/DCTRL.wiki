@@ -1,5 +1,4 @@
-# Wishlist
-## A place to put items we have decided would benefit the space.
+### A list of items we have decided would benefit the space.
 If the item is large or controversial, please first open an issue where we can discuss the matter, settled items only should make it onto this list.
 
 - Pendant lights
