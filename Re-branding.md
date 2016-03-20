@@ -8,6 +8,7 @@ Feel free to edit the list if you are a member and have access.
   * DecenTQ (for Tail-Quarters)
   * DecentLUG
 - Decntrl
+- Discentral
 - SlackSpace (Less hacking, More slacking. Also slackspace.ca is open and riffs of VHS's hackspace.ca domain)
 - The Common Room
 - MeatSpace
