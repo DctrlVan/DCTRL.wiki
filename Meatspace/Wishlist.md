@@ -9,7 +9,7 @@ If the item is large or controversial, please first open an issue where we can d
 - Server-grade computers (cool and quiet only)
 - 3D printer, the better the better!
 - Chess set (largish)
-- Jenga
+- ~~Jenga~~
 - Board games misc.
 - Tool cart
 - Peg board
