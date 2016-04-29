@@ -12,5 +12,5 @@ If the item is large or controversial, please first open an issue where we can d
 - ~~Jenga~~
 - Board games misc.
 - Tool cart
-- Peg board
+- ~~Peg board~~
 - Lectern
