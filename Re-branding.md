@@ -8,7 +8,7 @@ Feel free to edit the list if you are a member and have access.
   * DecenTQ (for Tail-Quarters)
   * DecentLUG
 - Open
-  *Open Vancouver (clever verbage)
+  * Open Vancouver (clever verbage)
 - dctrl
 - Decntrl
 - Discentral
