@@ -18,6 +18,7 @@ Feel free to edit the list if you are a member and have access.
 - MeatSpace
 - Ponies&Cream (Or some other ridiculous thing that only a space like ours could pull off)
 - P2P
+- The Node
 ## Logos
 Logo design has also been a topic of debate. Submissions welcome!
 
