@@ -2,21 +2,21 @@
 
 The following is a list of processes for onboarding a new member
 
-* Put their name, email, bitcoin address in the clubhouse spreadsheet
+* Put their name, email, bitcoin address in the clubhouse spreadsheet.
 https://docs.google.com/spreadsheets/d/1AmyabPFaGPWzzdZrddAfMYEhMvbbuHwuJ73oOW93k14/edit?usp=sharing
 The Bitcoin address needs to be generated from our main multisig account by Cam, Taylor, or Kiko. Otherwise take the bitcoin address of an ex-member(red label) and assign it to the new member.
 
-* Invite the new member into our slack chat (fill in their first name (at the least) so we know who they are if they pick a wacky handle that isn't their name)
+* Invite the new member into our slack chat (fill in their first name (at the least) so we know who they are if they pick a wacky handle that isn't their name).
 help: https://www.youtube.com/watch?v=_6iARmVpOrQ
 
 * Invite new member to Github if they have an account
 
-* Invite the new member to be able to view and edit our google calendar
-help: https://www.youtube.com/watch?v=z5U0ZCbSZgg
-choose make changes AND manage sharing then click add person, don't forget to click SAVE at the bottom of the page or it wont work.
+* Invite the new member to be able to view and edit our google calendar.
+  help: https://www.youtube.com/watch?v=z5U0ZCbSZgg
+  choose make changes AND manage sharing then click add person, don't forget to click SAVE at the bottom of the           page or it wont work.
 
-* Open the second locker to the left find the bag of keys and a fob to give to the new member (If it's locked ask someone who knows how to open it)
+* Open the second locker to the left find the bag of keys and a fob to give to the new member (If it's locked ask someone who knows how to open it).
 
-* Set them up with a bitcoin wallet
+* Set them up with a bitcoin wallet.
 
 **If anyone has anything to add to this please do.**
