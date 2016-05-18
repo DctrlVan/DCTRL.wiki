@@ -9,7 +9,7 @@ The Bitcoin address needs to be generated from our main multisig account by Cam,
 * Invite the new member into our slack chat (fill in their first name (at the least) so we know who they are if they pick a wacky handle that isn't their name).
 help: https://www.youtube.com/watch?v=_6iARmVpOrQ
 
-* Invite new member to Github if they have an account
+* Invite new member to Github if they have an account.
 
 * Invite the new member to be able to view and edit our google calendar.
   help: https://www.youtube.com/watch?v=z5U0ZCbSZgg
