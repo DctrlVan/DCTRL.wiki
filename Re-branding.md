@@ -13,8 +13,9 @@ Feel free to edit the list if you are a member and have access.
 - Decntrl
 - Discentral
 - SlackSpace (Less hacking, More slacking. Also slackspace.ca is open and riffs of VHS's hackspace.ca domain)
-- The Common Room
+- Decentral Commons
   * The Commons
+  * The Common Room
 - MeatSpace
 - Ponies&Cream (Or some other ridiculous thing that only a space like ours could pull off)
 - P2P
