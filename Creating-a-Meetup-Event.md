@@ -6,6 +6,7 @@
 **Note: for the address use 436 w Pender unless it's not there.**
 
 3. If you want to crosspost the event to any other meetups we have access to watch this video tutorial I [made](https://www.youtube.com/watch?v=22wK-A4B5ow) we have access to
+
 * The Vancouver Bitcoin Meetup
 * The Vancouver Ethereum Meetup
 * The Decentral Commons Meetup
