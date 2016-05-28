@@ -1,6 +1,6 @@
 # Cam's Vision
 
--The following vision is open-source and can be forked at anytime, the reason why I wrote this in the wiki is so I can direct new members to it, and so everyone understands where I'm coming from. If you want to write out your own vision statements please do and we can consolidate them at some point in the future. - Cam
+_The following vision is open-source and can be forked at anytime, the reason why I wrote this in the wiki is so I can direct new members to it, and so everyone understands where I'm coming from. If you want to write out your own vision statements please do and we can consolidate them at some point in the future. - Cam_
 
 Decentral has always been to me, ideally, an autonomous entity in itself, AKA a DAO or Decentralized Autonomous Organization. Another way to look at it is, an organization that has its administration and backend automated so it can be more efficient, transparent and incorruptible by human influence. Decentral sends out contracts to us as autonomous agents to help maintain and supply it, so it can continue to exist e.g. refill the pepsi machine or clean the toilet. There are several varieties of potential DAO's but In this case the Decentral DAO is a community / commons-centric layer, that stands to benefit our community as a whole, and is ideally scalable to accommodate other open-source spaces.
 
