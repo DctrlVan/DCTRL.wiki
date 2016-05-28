@@ -4,7 +4,7 @@
 
 2. Follow this video tutorial I [made.](https://www.youtube.com/watch?v=TvLZKLBTGIE) Note: for the address, use 436 w Pender unless the event is somewhere else.
 
-3. If you want to crosspost the event to any other meetups we have access to, watch this video tutorial I [made](https://www.youtube.com/watch?v=22wK-A4B5ow) we have access to
+3. If you want to crosspost the event to any other meetups we have access to, watch this video tutorial I [made](https://www.youtube.com/watch?v=22wK-A4B5ow)
 
 4. Always, always, always make sure you export the event into our decentral commons calendar. If you do not have access to the calendar ask an admin to add you. But if you are an active member you should already be in there.
 
