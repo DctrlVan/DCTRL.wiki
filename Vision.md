@@ -10,6 +10,6 @@ It's very similar to an '[Open Value Network](http://p2pfoundation.net/Open_Valu
 
 Although we are all friends and have natural trust between us, we should pretend that we don't know or trust each other. The main reason for this is that when we have a working automated governance model for our space, we can try to scale it to multiple spaces, and after that a neighborhood, and maybe eventually even a municipality. This Decentral DAO would be a decentralized commons that replaces much of the inefficient bureaucracy of legacy government with autonomous code that can be reviewed and audited, copy and pasted by anyone. This also means our working open-source model for decentralized governance can be utilized in places where corruption is heavy. Decentral "Nodes" (community spaces) could pop up anywhere in the world and help transition their local communities onto a crypto/DAO infrastructure for the 21st Century. 
 
-Does this vision seem very idealistic and grandiose? That's because it is, but our entire civilized world has been built from imagination, ideas & fiction, so don't knock it till you try it. ;P
+Does this vision seem very idealistic and grandiose? That's because it is, but our entire civilization has been built from imagination, ideas & fiction, so don't knock it till you try it. ;P
 
 This is the global Decentral website I made back in March 2014, which was the original inspiration for starting Decentral in Vancouver. http://decentral.network
