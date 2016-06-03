@@ -1,13 +1,13 @@
 
 # PROTOCOL
 
-Operate by the golden rule. i.e. Be Excellent to Each Other https://youtu.be/bqGlS5jxwdQ
+* Operate by the golden rule. i.e. Be Excellent to Each Other https://youtu.be/bqGlS5jxwdQ
 
-Conflicts are inevitable between human beings. No yelling, name-calling, or loud arguing in the public spaces. Walk it off, take space, and contact the person later on. Give a heads up to the coordinator or another trusted member if you're uncomfortable.
+* Conflicts are inevitable between human beings. No yelling, name-calling, or loud arguing in the public spaces. Walk it off, take space, and contact the person later on. Give a heads up to the coordinator or another trusted member if you're uncomfortable.
 
-We aim to teach and learn here-- don't make fun of people for not knowing something, or doing something wrong. On the other hand, don't try to do things you don't know how to do with other people's equipment or projects.
+* We aim to teach and learn here-- don't make fun of people for not knowing something, or doing something wrong. On the other hand, don't try to do things you don't know how to do with other people's equipment or projects.
 
-In general, be transparent and communicate openly about anything related to the space or collective. Do you see something broken? Are you unhappy with how something's being done? Do you have an amazing idea that will blow everyone's minds? Slack and Github issues are the place to pitch these in!
+* In general, be transparent and communicate openly about anything related to the space or collective. Do you see something broken? Are you unhappy with how something's being done? Do you have an amazing idea that will blow everyone's minds? Slack and Github issues are the place to pitch these in!
 
 
 # THE SPACE
