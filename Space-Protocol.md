@@ -12,15 +12,15 @@
 
 # THE SPACE
 
-For now, we need to keep a low public profile [a la Red Gate Society etc]. 436 West Pender is a clubhouse which is separate from the entity of Decentral Commons. Please list all events as located at 436 West Pender accordingly.
+* For now, we need to keep a low public profile [a la Red Gate Society etc]. 436 West Pender is a clubhouse which is separate from the entity of Decentral Commons. Please list all events as located at 436 West Pender accordingly.
 
-This is a public shared space, not a crash pad or home. If you plan to store anything here short term, stash it out of the way, and if you want to keep things here long term, propose the details in the active members Slack channel.
+* This is a public shared space, not a crash pad or home. If you plan to store anything here short term, stash it out of the way, and if you want to keep things here long term, propose the details in the active members Slack channel.
 
-Respect the space:
-* Don't use tech equipment or tools that you are not familiar with, or that have not been clearly described as belonging to the larger collective
-* Don't engage in activities and pursuits that are dangerous, illegal, or reasonably likely to cause liability
-* If you have ideas for significant changes or renovations, propose them to the group, don't just go crazy on your own. 
-* There's value to the hacker ethos of "just get on with it" for projects, but the clubhouse itself gets really chaotic if everything is constantly getting shifted and changed.
+* Respect the space:
+    * Don't use tech equipment or tools that you are not familiar with, or that have not been clearly described as belonging to the larger collective
+    * Don't engage in activities and pursuits that are dangerous, illegal, or reasonably likely to cause liability
+    * If you have ideas for significant changes or renovations, propose them to the group, don't just go crazy on your own. 
+    * There's value to the hacker ethos of "just get on with it" for projects, but the clubhouse itself gets really chaotic if everything is constantly getting shifted and changed.
 * Clean up after yourself:
     * throw away trash, recycle, and do dishes before leaving for the night 
     * try to move furniture etc. back where it was after activities
