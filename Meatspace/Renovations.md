@@ -5,7 +5,7 @@ A somewhat exhaustive todo-list where backlogged and non-controversial issues ca
 
 - [ ] Re-instate light switch at top of stairs.
 - [ ] Battery backup for mag-lock.
-- [ ] Re-wire bathroom light switch.
+- [x] Re-wire bathroom light switch.
 - [ ] Re-instate a door-bell/buzzer.
-- [ ] Hang pendant lights/spotlights in main room.
+- [x] Hang pendant lights/spotlights in main room.
 - [ ] Replace RFID reader on front door.
