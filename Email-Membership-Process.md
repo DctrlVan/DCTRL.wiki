@@ -8,7 +8,7 @@ _Note: Since there have been deletions and additions to the list, I typically wo
 4. Select "Manage Subscribers -> Delete All Subscribers". Confirm by typing DELETE
 5. Select "Add Subscriber -> Import Suibscribers"
 6. Select "Copy/Paste from File"
-7. In another tab/window, Open the "Decentral Clubhouse Spreadsheet" and copy the "First", "Last", "Email" and "Receiving Address" columns for the members. Do not include any members whom are highlighted in red or yellow. 
+7. In another tab/window, Open the "[Decentral Clubhouse Spreadsheet](https://docs.google.com/spreadsheets/d/1AmyabPFaGPWzzdZrddAfMYEhMvbbuHwuJ73oOW93k14/edit?usp=sharing)" and copy the "First", "Last", "Email" and "Receiving Address" columns for the members. Do not include any members whom are highlighted in red or yellow. 
 8. Paste this into the Mailchimp tab. (Do not worry if you have extra feilds selected as we can omit those on the next step.) Click the Billing warning and Next Step.
 9. Match the Columns, You will want matches for "First Name, Last Name, Email Address and BTC Address". Skip all other feilds. 
 10. Click Review, Make sure "Subscribed" is selected and click "Import". Importing the contacts is done. 
