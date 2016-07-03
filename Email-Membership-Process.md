@@ -17,8 +17,8 @@ _Note: Since there have been deletions and additions to the list, I typically wo
 
 1. From the Mailchimp dashboard, Select "Templates". 
 2. On the "Membership Dues" template, click the dropdown and select "Create Campaign". 
-2A. Add the price information and any current news/updates to be included in the campaign email.
 3. Select the "Decentral Member List" -> Send to entire list. Then proceed to the next step: setup.
 4. Name the campaign, ex: May Membership Renewal, this can also be the email subject. 
 5. Edit the text box to make any changes you wish to the main text box. Please note that the "*|FNAME|* and *|BTCADDRESS|* are placeholders which will be filled in automatically upon sending. Also the QR code link is automatically generated. Please do not make changes to these. 
+5a. Add the price information and any current news/updates to be included in the campaign email.
 6. Resolve any issues mailchimp flags, Then Send the campaign. 
