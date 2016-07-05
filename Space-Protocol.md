@@ -60,7 +60,7 @@ alert the active members channel to any suspicious activity accordingly
 
 # MEMBER MEETINGS
 
-* The meetings occur every other Wednesday in the space at 7pm, and are scheduled on the Decentral Google Calendar
+* The meetings occur every other Tuesday in the space at 7pm, and are scheduled on the Decentral Google Calendar
 * If you can't make it in person, you're free to beam in via Google Hangouts, just let us know that you plan to ahead of time!
 * In general, don't wait for a bi-weekly meeting to bring up new issues, write things down in the form of github issues or slack conversation; to save time the meetings should be mainly be about voting on existing issues
 * Meetings are not just for whining, if you come with problems, you should make an effort to also come with solutions and/or proposals to fix the situation.
