@@ -4,6 +4,7 @@ The following is a list of processes for onboarding a new member
 
 * Put their name, email, bitcoin address in the clubhouse spreadsheet.
 https://docs.google.com/spreadsheets/d/1AmyabPFaGPWzzdZrddAfMYEhMvbbuHwuJ73oOW93k14/edit?usp=sharing
+To see the main spreadsheet you must have edit access to the document, if you do click view and "hidden sheets" to unhide the main sheet called "paid"
 The Bitcoin address needs to be generated from our main multisig account by Cam, Taylor, or Kiko. Otherwise take the bitcoin address of an ex-member(red label) and assign it to the new member.
 
 * Invite the new member into our slack chat (fill in their first name (at the least) so we know who they are if they pick a wacky handle that isn't their name). Invite them to the locked active-members and decentral-2016 channels and new-members channels
