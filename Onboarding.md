@@ -19,6 +19,8 @@ help: https://www.youtube.com/watch?v=_6iARmVpOrQ
 
 * Open the second locker to the left find the bag of keys and a fob to give to the new member (If it's locked ask someone who knows how to open it).
 
+* Show them how to use their key fob 
+
 * Set them up with a bitcoin wallet.
 
 * Explain that decisions regarding the space happen online through our [Slack account](https://decentraldao.slack.com/) and issues or todo items can be added to our [github account](https://github.com/DecentralVan/decentral/issues). Please don't eg. leave messages on post-it notes around the space and expect members to find them in timely manner.
