@@ -5,5 +5,6 @@ At the end of the night of an event the last member(s) there should review this 
 * Make sure the backdoors (the ones up the spooky stairs) are CLOSED and LOCKED.
 * Grab all beer cans, make sure they're emptied and put in the recycling area.
 * Adjust couches and other furniture so everything looks square and even.
+* Make sure food is either put away/closed up, or thrown out, and make sure there's no food on the floor.
 * Turn off the projector
 * When you leave, make sure to lock the deadbolt of the front door.
