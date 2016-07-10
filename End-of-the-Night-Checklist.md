@@ -1,0 +1,9 @@
+# Checklist
+
+At the end of the night of an event the last member(s) there should review this checklist to make sure the space is safe and somewhat clean.
+
+* Make sure the backdoors (the ones up the spooky stairs) are CLOSED and LOCKED.
+* Grab all beer cans make sure they're emptied and put in the recycling area.
+* Adjust couches and other furniture so everything looks square and even.
+* Turn off the projector
+* When you leave, make sure to lock the deadbolt of the front door.
