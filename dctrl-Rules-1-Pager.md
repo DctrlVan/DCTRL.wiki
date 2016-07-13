@@ -1,18 +1,21 @@
-**Everyone Who Comes Here**
+# Congratulations!
 
+Thanks for joining our awesome community!
 
-* Operate by the golden rule. i.e. Be Excellent to Each Other
-* No yelling, name-calling, or fighting in the space. Walk it off if you get heated. Let another member know if you feel unsafe or attacked in any way.
-* No illicit drug use, underage drinking, or illegal alcohol sales.
-* Do not let random people in off the street, and except for during open events, make sure the door is fully closed after you enter and exit.
-* Don't mess around with tech, audio, or building equipment without explicit permission and/or guidance from a dctrl member.
-* If you are asked to leave the space by the members, you must do so.
-* This space is made possible by the paid membership structure, in which we all split the costs of the rent. If you come here regularly, you should contribute to that shared financial expense. Becoming a full paid member is highly encouraged, but if you don't, you can still donate via our posted QR codes or by talking to one of our central organizers.
+Please note that our full member guidelines (events, governance etc.) are on the wiki. Please review them at your leisure; in the mean-time here is an abridged starter sheet to get you going.
 
-**Members**
+In order to make the space welcoming and productive, please adhere to the following guidelines:
 
-* Transparent and clear communication is crucial to our operations. In general, we operate as a "do-ocracy" for our members, but any activities or projects that would dominate the space for any given amount of time, or significantly alter it, must be cleared by a quorum of members.
-* Though freelance co-working is encouraged, no commercial activity is to be conducted in the space, including sales of material objects or having your clients on-site.
-* Clean up after yourself. This includes trash, food, empties [RINSE them and put in the recycling bin], and dishes.
-* Don't mess with other people's stuff without asking. Also, don't leave your stuff scattered everywhere.
-* Consult the full dctrl Rules on the wiki for a refresher on all our guidelines around equipment use, setting up events and meetups, ping pong, and organizational governance.
+* If you are hosting an open-door event, verify each person that comes down the stairs is either a member or here for the meetup.
+* More generally, make sure the door is fully-closed on entry and exit. If you are last out, kill all but the hallway and fairy lights, then engage the physical dead-bolt on exit.
+* Don't unplug or re-arrange other people's equipment without consent, similarly don't leave your equipment set-up in a space that might be useful to others in your absence. We implement a full hot-desking policy, first-come, first-served. Keep desks clear for others.
+* If you are planning any activity that might be disruptive or occupy extensive space, message the members group first and adhere to an agreed schedule so others may plan accordingly.
+* Though freelance co-working is encouraged, no obvious commercial activity is to be conducted in the space. Sales of material objects or having your clients on-site must be agreed by member quorum first.
+* You may utilize the refrigerator for convenience, but ensure that anything you put in there does not remain for an excessive amount of time or past it's consume-by date.
+* You may use utensils etc. in the hallway cupboards, provided you wash and return them to their official resting place.
+* Clean up after yourself and any guests. This includes trash, food, empties (RINSE them and put in the recycling bin), and dishes.
+* If you're unsure how to use something, check the wiki first, there may be written guidelines.
+* The street address must not be used in an official capacity e.g. registering any kind of business there. Advertising the address for any events should be agreed with other members prior to execution.
+* Vacuum and Mop the floor once in a while, it won't kill you and will make you instantly more popular with other members.
+* Please pay your membership dues promptly when requested (our rent is not so forgiving), or notify the group of your intension to pause membership for any reason.
+* Do NOT use the space as a general storage space for things you don't want in your apartment, As a rule-of-thumb if you don't envision yourself or other members regularly using a particular item, it shouldn't be there. If you want to donate equipment to the space notify other members and add an entry to the wiki outlining your expectations.
