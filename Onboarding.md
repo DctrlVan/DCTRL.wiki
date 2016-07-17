@@ -15,7 +15,7 @@ help: https://www.youtube.com/watch?v=_6iARmVpOrQ
 
 * Invite the new member to be able to view and edit our google calendar.
   help: https://www.youtube.com/watch?v=z5U0ZCbSZgg
-  choose make changes AND manage sharing then click add person, don't forget to click SAVE at the bottom of the           page or it wont work.
+  choose make changes AND manage sharing then click add person, **don't forget to click SAVE at the bottom of the           page or it wont work.**
 
 * Open the second locker to the left find the bag of keys and a fob to give to the new member (If it's locked ask someone who knows how to open it).
 
