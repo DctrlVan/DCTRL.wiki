@@ -10,8 +10,11 @@ Here's a bit of information to get you started, whether you're just interested i
 
 ## How to become a member
 
-Join our Slack chat by:
-Get invited to view our Google events calendar by:
+### Join our Slack chat by:
+
+[Request an invite to our (pretty active) Slack Chat here](https://decentralslackvite.herokuapp.com)
+
+In Slack, you can ask anything you want in the #new-members channel. We can invite you to view our Google events calendar or sign you up to be a member. In our other channels, there are some pretty lively talks about politics, free/open source software, bitcoin, ethereum, and so on.
 
 ## Once you're a member
 
