@@ -3,10 +3,12 @@
 Here's a bit of information to get you started, whether you're just interested in the space or are a full member.
 
 ## About dctrl and decentralization
+**Cam: stuff from flyer/powerpoint**
 
 [describe philosophy of decentralization]
 
 ## Why should you become a dctrl member?
+
 
 ## How to become a member
 
