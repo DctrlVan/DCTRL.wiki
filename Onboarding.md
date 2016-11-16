@@ -2,6 +2,8 @@
 
 The following is a list of processes for onboarding a new member
 
+* Accept their membership money in Bitcoin or Cash, if it's cash put it in the safe and record it in the cash spreadsheet. Accept $5 more than usual for the key deposit.
+
 * Put their name, email, bitcoin address in the clubhouse spreadsheet.
 https://docs.google.com/spreadsheets/d/1AmyabPFaGPWzzdZrddAfMYEhMvbbuHwuJ73oOW93k14/edit?usp=sharing
 To see the main spreadsheet you must have edit access to the document, if you do click view and "hidden sheets" to unhide the main sheet called "paid". Hide the sheet again when you're done accessing by right clicking the "paid" tab at the bottom and click hide.
