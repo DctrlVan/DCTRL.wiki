@@ -1,4 +1,4 @@
-# Meetup Requirements
+## Meetup Requirements
 
 _If you're a member of DCTRL, the space is willing to pay out a bounty for those who throw successful meetups. A successful meetup is determined by the following:_
 
