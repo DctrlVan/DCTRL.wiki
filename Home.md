@@ -4,7 +4,7 @@ Here's a bit of information to get you started, whether you're just interested i
 
 ## Why should you become a dctrl member?
 
-As a "do-ocracy"-driven community commons, the dctrl collective encourages all participants to run with their cool ideas for events, space improvements, and general introduction of new ideas. By joining the space, you will not only have 24/7 access to one of the coolest locations in Vancouver, you'll also have the freedom and support to host your own meetups and events, to propose new collaborative projects and new equipment to potentially purchase. 
+As a ["do-ocracy"-driven](https://communitywiki.org/wiki/DoOcracy) community commons, the dctrl collective encourages all participants to run with their cool ideas for events, space improvements, and general introduction of new ideas. By joining the space, you will not only have 24/7 access to one of the coolest locations in Vancouver, you'll also have the freedom and support to host your own meetups and events, to propose new collaborative projects and new equipment to potentially purchase. 
 
 The unique value add here, besides our focus on decentralization and disruptive technologies, is the fluidity of the space's use itself: you can co-work, incite political movements, create art, do programming, or just hang out in the evenings to "lounge." Most of all, you'll be a part of an exciting community holding diverse interests.
 
