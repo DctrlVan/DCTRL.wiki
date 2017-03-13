@@ -1,4 +1,4 @@
-# Updating The Contact List
+# Admin: Updating The Contact List
 
 _Note: Since there have been deletions and additions to the list, I typically would delete the whole list and import a new list. This isn't needed and you can just do an import only, however this will not remove any members who need to be removed. I will write the instructions based on removing all users and creating a new list each month._
 
