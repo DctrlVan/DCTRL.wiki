@@ -4,8 +4,13 @@ Please open an issue for event ideas, only events that we have agreed on should 
 
 Event Title | Series | Organiser | Date | Status
 ----------- | ------ | --------- | -------------- | ------
-Sole Prop' intro | DecentralVan | @RobertaScarlett | 2016-03-19 | Confirmed
 Go Night | DecentLUG | @latrasis | | to-schedule
 Rust Night | DecentLUG | @latrasis | | to-schedule
-Sidewalk Hackathon | DecentralVan | @findkiko/@TRhode | | pending-code
+Sidewalk Hackathon | dctrl | @findkiko/@TRhode | | pending-code
 Documentary Night | Alternative-Living | @cammyjee | | to-schedule
+Linux Night Redux | dctrl | @chiselinc | | to-schedule
+Daytime "Free School" | Human Data Commons | @chiselinc | | to-schedule
+Cryptography workshops | dctrl | @chiselinc/@paulll | | to-schedule
+Estonian e-citizenship workshop | dctrl | @chiselinc | | to-schedule
+Weekday drop-in open house | dctrl | @chiselinc | | to-schedule
+Arduino workshops | dctrl | @tzadeket | | to-schedule
