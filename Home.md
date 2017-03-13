@@ -4,11 +4,17 @@ Here's a bit of information to get you started, whether you're just interested i
 
 ## Why should you become a dctrl member?
 
-As a "do-ocracy"-driven community commons, the dctrl collective encourages all participants to run with their cool ideas for events, space improvements, and general introduction of new ideas. By joining the space, you will not only have 24/7 access to one of the coolest locations in Vancouver, you'll also have the freedom and support to host your own meetups and events, to propose new collaborative projects and new equipment to potentially purchase. The unique value add here, besides our focus on decentralization and disruptive technologies, is the fluidity of the space's use itself: you can co-work, incite political movements, create art, do programming, or just hang out in the evenings to "lounge." Most of all, you'll be a part of an exciting community holding diverse interests.
+As a "do-ocracy"-driven community commons, the dctrl collective encourages all participants to run with their cool ideas for events, space improvements, and general introduction of new ideas. By joining the space, you will not only have 24/7 access to one of the coolest locations in Vancouver, you'll also have the freedom and support to host your own meetups and events, to propose new collaborative projects and new equipment to potentially purchase. 
+
+The unique value add here, besides our focus on decentralization and disruptive technologies, is the fluidity of the space's use itself: you can co-work, incite political movements, create art, do programming, or just hang out in the evenings to "lounge." Most of all, you'll be a part of an exciting community holding diverse interests.
 
 ## How to become a member
 
-You can, of course, become a member simply by asking a senior member on site at the space during an event or public dropin. Another way is to [request an invite to our (pretty active) Slack Chat here](https://decentralslackvite.herokuapp.com). In Slack, you can ask anything you want in the #new-members channel. We will also invite paying members into the #active-members channel. We can invite you to view our Google events calendar or sign you up to be a member. In our other channels, there are some pretty lively talks about politics, free/open source software, bitcoin, ethereum, and so on. A final option, but one that might take a little longer to receive a response to, is to email us at info@decentral.network and inquire about membership.
+You can, of course, become a member simply by asking a senior member on site at the space during an event or public dropin. Another way is to [request an invite to our (pretty active) Slack Chat here](https://decentralslackvite.herokuapp.com). 
+
+In Slack, you can ask anything you want in the #new-members channel. We will also invite paying members into the #active-members channel. We can invite you to view our Google events calendar or sign you up to be a member. In our other channels, there are some pretty lively talks about politics, free/open source software, bitcoin, ethereum, and so on. 
+
+A final option, but one that might take a little longer to receive a response to, is to email us at info@decentral.network and inquire about membership.
 
 ## Once you're a member
 
@@ -32,4 +38,6 @@ You can, of course, become a member simply by asking a senior member on site at 
 
 ### Contributing to the space
 
-The greatest contribution you can make to dctrl is expanding our circle of dynamic, excited participants, especially by hosting unique meetups that will bring in more community involvement. It's also always helpful if you can nab free (high quality!) tech equipment for the space or, best of all, donations. Helping with general cleanup, attending to github issues and fixing things up, and showing up and participating in meetings are all core contributions that are appreciated. This place only works because our dedicated crew puts the work in-- and the outcome and benefits are definitely worth it.
+The greatest contribution you can make to dctrl is expanding our circle of dynamic, excited participants, especially by hosting unique meetups that will bring in more community involvement. It's also always helpful if you can nab free (high quality!) tech equipment for the space or, best of all, donations. 
+
+Helping with general cleanup, attending to github issues and fixing things up, and showing up and participating in meetings are all core contributions that are appreciated. This place only works because our dedicated crew puts the work in-- and the outcome and benefits are definitely worth it.
