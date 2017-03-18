@@ -30,7 +30,7 @@ Fluff the cushions and pillow, feel free to take a nap :)
 Empty the garbage
 
 Hallway:
-Sweep
+Sweep,
 Mop (one day :) 
 Take out the trash and recycling
 Organize the pantry and give it a dusting
