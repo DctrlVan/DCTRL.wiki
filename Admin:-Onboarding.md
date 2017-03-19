@@ -8,7 +8,7 @@ The following is a list of processes for onboarding a new member
 
 * Next a Bitcoin address needs to be generated for the new member. The Bitcoin address needs to be generated from our main multisig account by Cam, Taylor, or Kiko. Otherwise take the bitcoin address of an ex-member(red label) and assign it to the new member.
 
-* Invite the new member into our slack chat (fill in their first name (at the least) so we know who they are if they pick a wacky handle that isn't their name). Invite them to the locked #active-members and #decentral-2017 channels and #new-members channels. [Video walkthrough available here](https://www.youtube.com/watch?v=_6iARmVpOrQ)
+* Invite the new member into our slack chat (fill in their first name (at the least) so we know who they are if they pick a wacky handle that isn't their name). Invite them to the locked #active-members and #github-activity channels and #new-members channels. [Video walkthrough available here](https://www.youtube.com/watch?v=_6iARmVpOrQ)
 
 * Invite new member to Github repository if they have an account.
 
