@@ -10,7 +10,7 @@ The unique value add here, besides our focus on decentralization and disruptive 
 
 ## How to become a member
 
-You can, of course, become a member simply by asking a senior member on site at the space during an event or public dropin. Another way is to [request an invite to our (pretty active) Slack Chat here](https://dctrlvan.slack.com/shared_invite/MTcxOTM3NTYwNzU5LTE0OTI1NjIyOTQtNjI1ZDhlNDk2Yg). 
+You can, of course, become a member simply by asking a senior member on site at the space during an event or public dropin. Another way is to [Join our (pretty active) Slack Chat here](https://dctrlvan.slack.com/shared_invite/MTcxOTM3NTYwNzU5LTE0OTI1NjIyOTQtNjI1ZDhlNDk2Yg). 
 
 In Slack, you can ask anything you want in the #new-members channel. We will also invite paying members into the #active-members channel. We can invite you to view our Google events calendar or sign you up to be a member. In our other channels, there are some pretty lively talks about politics, free/open source software, bitcoin, ethereum, and so on. 
 
