@@ -34,7 +34,7 @@ A final option, but one that might take a little longer to receive a response to
 * Try to keep your personal items out of the way, especially once you leave for the day.
 * Do your dishes before leaving for the day, and make sure that if you make coffee or food you clean up after yourself.
 * Are you the last person leaving after 9pm? Top rules: pick up any obvious trash around the space, cover the top of the main trash can, and lock the deadbolt on the front door as you leave. Beyond this, we'd appreciate if you follow the [end of night checklist](https://github.com/DecentralVan/decentral/wiki/Orientation:-End-of-the-Night-Checklist)
-* Is the garbage gross? [Here's how to take it out.]https://github.com/DecentralVan/decentral/wiki/Orientation:-Garbage
+* Is the garbage gross? [Here's how to take it out.](https://github.com/DecentralVan/decentral/wiki/Orientation:-Garbage)
 
 ### Contributing to the space
 
