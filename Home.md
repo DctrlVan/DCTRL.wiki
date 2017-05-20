@@ -1,5 +1,7 @@
 # Welcome to dctrl! 
 
+dctrl is a Vancouver, BC community commons which enacts a non-hierarchical shared leadership structure to maintain a unique autonomous event space and 'clubhouse' in the middle of the city. By splitting the rent and voting on activities, decisions, and 'spends' from our Bitcoin wallet, we are able to share resources and equipment that none of us could afford on our own. Plus, we get to have fun with a diverse and exciting group of friends!
+
 Here's a bit of information to get you started, whether you're just interested in the space or have just signed on as a member.
 
 ## Why should you become a dctrl member?
@@ -33,7 +35,7 @@ A final option, but one that might take a little longer to receive a response to
 * Ask members who have been around longer if anything out of the ordinary arises-- better safe than sorry, so @channel in Slack's #active-members if there seems to be something strange afoot.
 * Try to keep your personal items out of the way, especially once you leave for the day.
 * Do your dishes before leaving for the day, and make sure that if you make coffee or food you clean up after yourself.
-* Are you the last person leaving after 9pm? Top rules: pick up any obvious trash around the space, cover the top of the main trash can, and lock the deadbolt on the front door as you leave. Beyond this, we'd appreciate if you follow the [end of night checklist](https://github.com/DecentralVan/decentral/wiki/Orientation:-End-of-the-Night-Checklist)
+* Are you the last person leaving after 9pm? Top rules: pick up any obvious trash around the space, cover the top of the main trash can, and lock the deadbolt on the front door as you leave. Beyond this, we'd appreciate if you follow the [end of night checklist.](https://github.com/DecentralVan/decentral/wiki/Orientation:-End-of-the-Night-Checklist)
 * Is the garbage gross? [Here's how to take it out.](https://github.com/DecentralVan/decentral/wiki/Orientation:-Garbage)
 
 ### Contributing to the space
