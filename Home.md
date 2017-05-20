@@ -1,6 +1,6 @@
 # Welcome to dctrl! 
 
-dctrl is a Vancouver, BC community commons which enacts a non-hierarchical shared leadership structure to maintain a unique autonomous event space and 'clubhouse' in the middle of the city. By splitting the rent and voting on activities, decisions, and 'spends' from our Bitcoin wallet, we are able to share resources and equipment that none of us could afford on our own. Plus, we get to have fun with a diverse and exciting group of friends!
+dctrl is a Vancouver, BC community commons which uses a non-hierarchical shared leadership structure to maintain a unique autonomous event space and 'clubhouse' in the middle of the city. By splitting the rent and voting on activities, decisions, and 'spends' from our Bitcoin wallet, we are able to share resources and equipment that none of us could afford on our own. Plus, we get to have fun with a diverse and exciting group of friends!
 
 Here's a bit of information to get you started, whether you're just interested in the space or have just signed on as a member.
 
