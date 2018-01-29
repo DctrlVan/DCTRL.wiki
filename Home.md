@@ -16,7 +16,7 @@ You can, of course, become a member simply by asking a senior member on site at 
 
 In Slack, you can ask anything you want in the #new-members channel. We will also invite paying members into the #active-members channel. We can invite you to view our Google events calendar or sign you up to be a member. In our other channels, there are some pretty lively talks about politics, free/open source software, bitcoin, ethereum, and so on. 
 
-A final option, but one that might take a little longer to receive a response to, is to email us at info@ctrl.ca and inquire about membership.
+A final option, but one that might take a little longer to receive a response to, is to email us at info@dctrl.ca and inquire about membership.
 
 ## Once you're a member
 
