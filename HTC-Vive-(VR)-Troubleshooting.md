@@ -1,7 +1,7 @@
 # No image:
 Unplug the HDMI cable that goes to the projector and plug in the VR cable with the orange tape around it. Close and restare the stream application.
 
-# No sound::
+# No sound:
 Click the sound icon on the left of the taskbar and click the sound cark listed. Choose the correct HDMI sound output device and close and restart Stream application. Close and restart the Stream application.
 
 # Otherwise:
