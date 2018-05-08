@@ -30,7 +30,7 @@
 
 * Keep the space secure: 
     * always check that the magnet lock has fastened securely after you close the door
-    * lock the deadbolt if you are the last person to leave after 9:30
+    * lock the deadbolt if you are the last person to leave (VERY IMPORTANT) never leave the deadbolt unlocked if there is no one in the space
     * let one of the main coordinators know ASAP if you lose your key/fob
     * unfortunately, there can be some rapscallions in the neighbourhood, so if someone just wanders in randomly, introduce yourself, find out why they're here, and don't leave them alone in the space
 alert the active members channel to any suspicious activity accordingly
@@ -42,9 +42,9 @@ alert the active members channel to any suspicious activity accordingly
 * Consult the wiki [still-to-do] to see if there is a defined protocol/owner for the eqpmt in question.
 * Put it back exactly how/where you found it.
 * If it is noisy, consult others in the space first and offer to close any doors between yourself and other occupants to help with noise control.
-* If prolongued and disruptive noise is expected (bigger projects), notify members via slack and organize a time in advance so that others know what to expect.
+* If prolonged and disruptive noise is expected (bigger projects), notify members via slack and organize a time in advance so that others know what to expect.
 * If it emits dust/dirt, make sure you sweep/vacuum afterwards. If this is impractical (multi-session projects) then apologize and notify people so they can plan accordingly.
-* If you break something, then notify the owner/group promptly and take it from there. Don't let it go un-noticed until later when it might cause more disapointment to others.
+* If you break something, then notify the owner/group promptly and take it from there. Don't let it go un-noticed until later when it might cause more disappointment to others.
 
 # PING PONG
 
@@ -60,12 +60,12 @@ alert the active members channel to any suspicious activity accordingly
 
 # MEMBER MEETINGS
 
-* The meetings occur every other Tuesday in the space at 7pm, and are scheduled on the Decentral Google Calendar
+* The meetings occur once a month at the space around 7pm, and are scheduled on the Decentral Google Calendar
 * If you can't make it in person, you're free to beam in via Google Hangouts, just let us know that you plan to ahead of time!
-* In general, don't wait for a bi-weekly meeting to bring up new issues, write things down in the form of github issues or slack conversation; to save time the meetings should be mainly be about voting on existing issues
+* In general, don't wait for a monthly meeting to bring up new issues, write things down in the form of github issues or slack conversation; to save time the meetings should be mainly be about voting on existing issues
 * Meetings are not just for whining, if you come with problems, you should make an effort to also come with solutions and/or proposals to fix the situation.
 * Contribute any concerns or agenda items on the Slack active members channel in advance of the meeting, and we will work them into the agenda
-* Everyone is encouraged to collaborate on meeting notes on Etherpad so we get a well-rounded view of what goes on and what's decided. Before a meeting commences, it should be established which member will be publishing minutes (although everyone can contribute to the notes)
+* Everyone is encouraged to collaborate on meeting notes on google docs so we get a well-rounded view of what goes on and what's decided. Before a meeting commences, it should be established which member will be publishing minutes (although everyone can contribute to the notes)
 
 # SETTING UP EVENTS
 
