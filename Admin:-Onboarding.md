@@ -26,6 +26,6 @@ The following is a list of processes for onboarding a new member
 
 * Explain the decision making process and how there are (ideally) monthly meetings scheduled regularly, with occasional online polling.
 
-* Show them how the issues system on Github works [github account](https://github.com/DecentralVan/decentral/issues). Please don't eg. leave messages on post-it notes around the space and expect members to find them in timely manner.
+* Show them how the issues system on Github works [github account](https://github.com/DecentralVan/decentral/issues) or show them Cam's [video tutorial walkthrough](https://photos.app.goo.gl/6b6FAAa6cBK3zd9j6) Please don't eg. leave messages on post-it notes around the space and expect members to find them in timely manner.
 
 * Direct them toward the [full rules page](https://github.com/DecentralVan/decentral/wiki/Orientation:-Dctrl-Rules-(Full)) in the wiki, and the lock-up procedure at night (if they have a deadbolt key).
