@@ -67,19 +67,6 @@ alert the active members channel to any suspicious activity accordingly
 * Contribute any concerns or agenda items on the Slack active members channel in advance of the meeting, and we will work them into the agenda
 * Everyone is encouraged to collaborate on meeting notes on google docs so we get a well-rounded view of what goes on and what's decided. Before a meeting commences, it should be established which member will be publishing minutes (although everyone can contribute to the notes)
 
-# SETTING UP EVENTS
-
-* To maintain consensus and organization as we scale, there need to be a few guidelines established for event scheduling: [I'm just braindumping these, feel free to suggest changes or new ideas!]
-    * Events can only be scheduled by, or in coordination with, paying members
-        * If you want to set up a new event that will be attended by non-members, please run it by the community on the Slack #events channel at least one week in advance
-        * If you want to set up a weekly, recurring meetup, please propose it as an agenda item for our fortnightly members meetings
-        * Once you're "approved" to host the event, you can access info on how to post it to our calendar and Meetup account-- you're likely to get higher attendance the earlier you advertise
-    * For the actual event:
-        * Show up at least 15 minutes before it's scheduled to start, and prop the door using the deadbolt-- often newcomers will trickle in early
-        * Ideally, get the projector going, and show onscreen the wifi login and commonly asked questions [we'll set this up soon]
-        * Either just before beginning, or at the very end, describe Decentral Commons, our mission, and membership-- offer to take down info for Slack/calendar invites, try to seek donations
-        * Make sure the space is clean and everything is put back where you found it!
-
 # VALUES
 
 * Decentralization
