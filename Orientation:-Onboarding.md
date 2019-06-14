@@ -14,7 +14,7 @@ When you are in the space or on the Keybase channels, in order to keep things we
 
 ## 2. How To Do Everything
 
-1. Learn the rules: [Dctrl Rules (Full)](https://github.com/DctrlVan/DCTRL/wiki/Orientation:-Dctrl-Rules-(Full))
+1. Learn the rules: [Dctrl Rules](https://github.com/DctrlVan/DCTRL/wiki/Orientation:-Dctrl-Rules)
 2. Learn how to close up the space if you are the last people or person to leave: [End of Night Checklist](https://github.com/DctrlVan/DCTRL/wiki/Orientation:-End-of-the-Night-Checklist)
 3. Learn how to clean the space: [Cleaning Instructions](https://github.com/DctrlVan/DCTRL/wiki/Orientation:-Cleaning)
 4. Learn how to take out the garbage: [Garbage Instructions](https://github.com/DctrlVan/DCTRL/wiki/Orientation:-Garbage)
