@@ -2,6 +2,7 @@
 
 * All public meetups must be free to attend-- this is a not-for-profit space, meetups are for education.
 * No recurring meetups (its better to post monthly based on how meetup.com works-- automatic announcements are confusing/spamming) - exceptions to this rule must be approved at a member meeting.
+* Advertising the space's address for any events should be agreed with other members prior to execution.
 * Events can only be scheduled by, or in coordination with, paid-up members in good standing.
 * If you want to set up a new event that will be attended by non-members, please run it by the membership in #general on Keybase at least one week in advance.
 * Once you're "approved" to host the event, you can find info on how to post it to our calendar and Meetup account below-- you're likely to get higher attendance the earlier you advertise.
@@ -13,6 +14,7 @@
 * You must be at the space for your meetup at least 30 minutes early.
 * You are responsible for cleaning the room before your event.
 * Prop the door using the deadbolt, weather and safety permitting-- often newcomers will trickle in early.
+* Verify that each person that comes down the stairs is either a member or here for the meetup.
 * You are responsible for cleaning the room after your event and putting everything back where you found it.
 * Ideally, get the projector going, and show onscreen the wifi login and commonly asked questions [we'll set this up soon].
 * Either just before beginning, or at the very end, describe Decentral Commons, our mission, and membership-- offer to take down info for Keybase invites, try to seek donations.
