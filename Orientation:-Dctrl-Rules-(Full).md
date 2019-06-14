@@ -3,6 +3,11 @@
 
 * Operate by the golden rule. i.e. Be Excellent to Each Other https://youtu.be/bqGlS5jxwdQ
 
+* If someone is not operating by the golden rule, invoke the "leave me alone rule", which is:  
+  ***if someone asks you to stop talking to them or leave them alone, do it***.  
+  And if someone asks you to follow the "leave me alone rule", ***follow it***.  
+  [Escalation procedure forthcoming].
+
 * Conflicts are inevitable between human beings. No yelling, name-calling, or loud arguing in the public spaces. Walk it off, take space, and contact the person later on. Give a heads up to the coordinator or another trusted member if you're uncomfortable.
 
 * We aim to teach and learn here-- don't make fun of people for not knowing something, or doing something wrong. On the other hand, don't try to do things you don't know how to do with other people's equipment or projects.
