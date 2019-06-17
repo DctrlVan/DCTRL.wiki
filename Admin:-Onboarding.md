@@ -1,31 +1,17 @@
-## Onboarding
+The first monthly payment can be accepted via bitcoin transfer or cash payment, the latter of which will be logged and added to the safe. You can keep track of cash payments on a paper spreadsheet if there is one in the safe, or via card in the AO. Failing those things, leave a note in the safe. 
 
-The following is a list of processes for onboarding a new member
+As DCTRL is a cryptocurrency focused space all members are strongly encouraged to make membership payments in bitcoin. 
 
-* Accept their membership money in Bitcoin or Cash. If it's cash put it in the safe and record it into AO from your account.
+After the first months membership dues are collected a FOB will be issued to the new member, FOBS can be found in the main locker. Test the FOB to make sure it works.
 
-* Invite the new member into our [Slack chat](https://dctrlvan.slack.com/shared_invite/MTcxOTM3NTYwNzU5LTE0OTI1NjIyOTQtNjI1ZDhlNDk2Yg) and Keybase (team name, dctrlvan)
+New members should be made aware of the deadbolt, as deadbolt keys will only be issued if absolutely necessary (early morning co-working, running events) and at least three voting members agree to issue one. All members with deadbolt keys should be accounted for in the AO and on a list kept in the safe.
 
-* Invite them to the locked #active-members channel in Slack and Keybase.
+New members will be invited to join the Keybase and the [Github]([Github Organization](https://github.com/dctrlvan) ), and are encouraged to participate.
 
-* Invite the new member to our [Github Organization](https://github.com/dctrlvan) if they have an account.
+An introduction to the [AO](https://dctrl.ca/#/) should be set up, if not immediately then within the first week of membership. 
 
-* Invite the new member to be able to view and edit our google calendar. [Video walkthrough available here](https://www.youtube.com/watch?v=z5U0ZCbSZgg) When setting this up, choose "make changes AND manage sharing" then click add person
+New members should be given a walkthrough of the space, including safety precautions, rules and off-limit areas. Respect for our equipment, property and other members should be stressed.
 
-* Open the main locker, find the bag of blue fobs and grant them one (If it's locked, ask someone who knows how to open it). If the member is coworking they may require a deadbolt key for practicality and early morning access. If they are a reputable and trusted guest staying from out of town, they may also require a key. 
+New members should be directed to this Wiki and must read through all DCTRL rules and guidelines at their earliest convenience, as the wiki includes rules for members as well as instructions on how to run a [meet-up](https://github.com/DctrlVan/DCTRL/wiki/Orientation:-Meetups) or using the AO. 
 
-* Show them how to use their fob or fob/key pair at the door and make sure it works. Sign them up with an account on dctrl.ca and register the number on their fob, into the system. 
-
-* Give them a walkthrough of the space and AO (dctrl.ca) at the same time. be sure to highlight the door, bitpepsi, bounties, payments, VR, access control, and Gold Dr. Dre record. See if they have any questions.
-
-* Recommend them to get the eclair bitcoin wallet so they can [interface with our lightning node](https://dctrl.ca/#/NODES) and open a payment channel.
-
-* Encourage them to participate, explain the culture of the space and that they are free to do-ocracy meetups, events, and anything else they would like, within the bounds of the space protocol (rules). 
-
-* Note how Doge spelled backwards = Egod and that the nonbelievers will be expunged from history.
-
-* Explain the decision making process and how there are (ideally) monthly meetings scheduled regularly, with occasional online polling.
-
-* Show them how the issues system on Github works [github account](https://github.com/DecentralVan/decentral/issues) or show them Cam's [video tutorial walkthrough](https://photos.app.goo.gl/6b6FAAa6cBK3zd9j6) Please don't eg. leave messages on post-it notes around the space and expect members to find them in timely manner.
-
-* Direct them toward the [full rules page](https://github.com/DecentralVan/decentral/wiki/Orientation:-Dctrl-Rules-(Full)) in the wiki, and the lock-up procedure at night (if they have a deadbolt key).
+Referring to this wiki should be the first step for any member who has a question about commons issue before asking someone else.
