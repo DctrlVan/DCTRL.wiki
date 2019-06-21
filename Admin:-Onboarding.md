@@ -6,7 +6,7 @@ After the first months membership dues are collected a FOB will be issued to the
 
 New members should be made aware of the deadbolt, as deadbolt keys will only be issued if absolutely necessary (early morning co-working, running events) and at least three voting members agree to issue one. All members with deadbolt keys should be accounted for in the AO and on a list kept in the safe.
 
-New members will be invited to join the Keybase and the [Github]([Github Organization](https://github.com/dctrlvan) ), and are encouraged to participate.
+New members will be invited to join the Keybase and the [Github Organization](https://github.com/dctrlvan), and are encouraged to participate.
 
 An introduction to the [AO](https://dctrl.ca/#/) should be set up, if not immediately then within the first week of membership. 
 
