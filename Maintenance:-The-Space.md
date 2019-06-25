@@ -21,7 +21,7 @@
 
 ## Back room:
 * [ ] Sweep 
-* Clean the table top
+* [ ] Clean the table top
 * [ ] Fluff the cushions and pillow, feel free to take a nap :)
 * [ ] Empty the garbage
 
