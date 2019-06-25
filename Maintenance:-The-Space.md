@@ -1,3 +1,5 @@
+**A clean place is a happy place**
+
 ## Bathroom:
 * [ ] Clean the sink
 * [ ] Clean the toilet
