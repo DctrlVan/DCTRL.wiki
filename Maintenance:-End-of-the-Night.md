@@ -17,9 +17,8 @@ At the end of the night of an event the last member(s) there should review this 
 * [ ] Switch off the strip light above the work bench in the back room. Put any relevant items in the black box to the right of the workbench.
 * [ ] Turn off the main room and stairway lights at the bottom of the front stairs.
 * [ ] Deadbolt the front door upon exit.
+
 &nbsp;  
-&nbsp; 
-Last followed on: __________________________________________________  
+#### Last followed on: __________________________________________________  
 &nbsp;  
-&nbsp;  
-Last followed by: __________________________________________________  
+#### Last followed by: __________________________________________________  
