@@ -1,6 +1,11 @@
-[End of the night](https://github.com/DctrlVan/DCTRL/wiki/Maintenance:-End-of-the-Night)
+# [End of the night](https://github.com/DctrlVan/DCTRL/wiki/Maintenance:-End-of-the-Night)
 
-[Maintaining the space](https://github.com/DctrlVan/DCTRL/wiki/Maintenance:-The-Space)
+What to do at the end of the night after an event.
 
-[Maintaining garbage](https://github.com/DctrlVan/DCTRL/wiki/Maintenance:-Garbage)
+# [Maintaining the space](https://github.com/DctrlVan/DCTRL/wiki/Maintenance:-The-Space)
 
+How to keep the space running well.
+
+# [Taking out the garbage](https://github.com/DctrlVan/DCTRL/wiki/Maintenance:-Garbage)
+
+How to take out the garbage.
