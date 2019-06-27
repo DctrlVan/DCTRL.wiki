@@ -1,5 +1,3 @@
-# Taking out the Garbage
-
 Taking out the garbage is a really, really nice thing to do when it's full, and it prevents the space from smelling awful. People who take out the garbage are amazing.
 
 * [ ] Grab the garbage keys that are hanging above the can.
