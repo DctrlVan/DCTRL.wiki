@@ -1,11 +1,9 @@
-Note: For related items that need procuring, please add them to the Wishlist page.
+Any maintenance not related to routine cleaning. 
 
-### Todo list
-A somewhat exhaustive todo-list where backlogged and non-controversial issues can be hosted. Please consider opening an issue as a first step, once discussed and settled it can end up here later. (New additions to this list won't benefit from the same visibility) 
+Before undertaking any task that involved rewiring, painting the walls, breaking down walls etc. do run it by a reasonable number of paying members first and create a card in the AO for the task. 
 
-- [ ] Re-instate light switch at top of stairs.
-- [ ] Battery backup for mag-lock.
-- [x] Re-wire bathroom light switch.
-- [ ] Re-instate a door-bell/buzzer.
-- [x] Hang pendant lights/spotlights in main room.
-- [ ] Replace RFID reader on front door.
+Compensation for the task should be discussed before and not after, especially if supplies need to be purchased.
+
+Keep in mind DCTRL is a rented space and not owned by the members, so there is a limit to what we can change.
+
+That being said we are always trying to improve our basement home.
