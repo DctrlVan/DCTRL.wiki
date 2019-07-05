@@ -3,9 +3,13 @@ This page is a sort of Fridge where we proudly exhibit the accomplishments, proj
 **Projects and Events**
 
 [ms GNU's Youtube Channel](https://www.youtube.com/channel/UCQyxJdnWU_iHgELmtjZW6EA)
+
 [Crypto Fundraising through donations, fashion and art](https://www.cryptanthropy.com/)
+
 [A coin to facilitate the teaching and learning of English](http://eslcoin.org/)
+
 [A four day crypto-convention organized and run by DCTRL members](http://dogecon.fun/)
+
 [Live electronic music and media involving a longstanding DCTRL member](http://sequentialcircus.ca/)  
 
 **Blogs**
@@ -17,7 +21,10 @@ This page is a sort of Fridge where we proudly exhibit the accomplishments, proj
 **In the News**
 
 [https://cryptopsychedelic.com/speakers/alex-salkeld/](https://cryptopsychedelic.com/speakers/alex-salkeld/)
+
 [https://www.straight.com/life/588421/worlds-first-dogecoin-atm-launches-vancouver](https://www.straight.com/life/588421/worlds-first-dogecoin-atm-launches-vancouver)
+
 [https://www.vancouverisawesome.com/2018/06/19/vancouver-celebrates-crypto-culture-with-dogecon/](https://www.vancouverisawesome.com/2018/06/19/vancouver-celebrates-crypto-culture-with-dogecon/)
+
 [https://www.newsbtc.com/](https://www.newsbtc.com/)
 
