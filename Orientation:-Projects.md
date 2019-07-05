@@ -1,7 +1,9 @@
 Our community hackspace has been the breeding ground for many exciting, varying projects that have emerged from the fertile brains of our lovely members. For current projects see below:
 
 DCTRL AO
+
 MESH NETWORK
+
 HIPPIE SOUPS
 (feel free to edit this list and add more internal links)
 
