@@ -8,6 +8,4 @@ No preliminary knowledge or education is required to attend, just a general inte
 
 All DCTRL events are free in order to remove the barriers that may prevent anyone from learning more about the technology and getting involved in blockchain.
 
-DCTRL is a [safe space](https://github.com/DctrlVan/DCTRL/wiki/DCTRL-IS-A-SAFE-SPACE) that has hosted many guests of different backgrounds in order to foster a diverse community within the world of cryptocurrency. 
-
 Any and all are welcome to join us.
